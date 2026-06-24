@@ -11,4 +11,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0213-house-robber-ii](https://github.com/sumandey7684/Leetcode-solutions/tree/master/0213-house-robber-ii) |
+| [3700-number-of-zigzag-arrays-ii](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3700-number-of-zigzag-arrays-ii) |
+## Math
+|  |
+| ------- |
+| [3700-number-of-zigzag-arrays-ii](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3700-number-of-zigzag-arrays-ii) |
 <!---LeetCode Topics End-->
