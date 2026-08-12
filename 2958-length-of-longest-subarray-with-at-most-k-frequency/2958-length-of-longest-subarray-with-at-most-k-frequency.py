@@ -1,0 +1,13 @@
+import collections
+class Solution(object):
+    def maxSubarrayLength(self, nums, k):
+
+        cnt = collections.Counter()
+        result = left = 0
+        for right in xrange(len(nums)):
+            cnt[nums[right]] += 1
+            while not (cnt[nums[right]] <= k):
+                cnt[nums[left]] -= 1
+                left += 1
+            result = max(result, right-left+1)
+        return result
