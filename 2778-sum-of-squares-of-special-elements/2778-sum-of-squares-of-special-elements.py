@@ -1,5 +1,6 @@
 class Solution(object):
     def sumOfSquares(self, nums):
+
         result = 0
         for i in xrange(1, int(len(nums)**0.5)+1):
             if len(nums)%i:
