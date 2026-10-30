@@ -4,8 +4,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Array
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0213-house-robber-ii](https://github.com/sumandey7684/Leetcode-solutions/tree/master/0213-house-robber-ii) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | Medium |
 | [0312-burst-balloons](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0312-burst-balloons/) | Hard |
@@ -51,8 +51,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3903-smallest-stable-index-i](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3904-smallest-stable-index-ii) |
 ## Dynamic Programming
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0022-generate-parentheses](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0022-generate-parentheses/) | Medium |
 | [0213-house-robber-ii](https://github.com/sumandey7684/Leetcode-solutions/tree/master/0213-house-robber-ii) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0309-best-time-to-buy-and-sell-stock-with-cooldown/) | Medium |
@@ -71,8 +71,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3700-number-of-zigzag-arrays-ii](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3700-number-of-zigzag-arrays-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/sumandey7684/Leetcode-solutions/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 ## Math
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0371-sum-of-two-integers](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0371-sum-of-two-integers/) | Medium |
 | [1140-stone-game-ii](https://github.com/sumandey7684/Leetcode-solutions/tree/master/1140-stone-game-ii) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/sumandey7684/Leetcode-solutions/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
@@ -92,8 +92,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3875-construct-uniform-parity-array-i](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3886-sum-of-sortable-integers](https://github.com/sumandey7684/Leetcode-solutions/tree/main/3886-sum-of-sortable-integers/) | Hard |
 ## Hash Table
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0355-design-twitter](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0355-design-twitter/) | Medium |
 | [0740-delete-and-earn](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0740-delete-and-earn/) | Medium |
 | [0846-hand-of-straights](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0846-hand-of-straights/) | Medium |
@@ -110,14 +110,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3737-count-subarrays-with-majority-element-i](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3739-count-subarrays-with-majority-element-ii) |
 ## Divide and Conquer
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sumandey7684/Leetcode-solutions/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 ## Segment Tree
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/sumandey7684/Leetcode-solutions/tree/main/2916-subarrays-distinct-element-sum-of-squares-ii/) | Hard |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3525-find-x-value-of-array-ii](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3525-find-x-value-of-array-ii) |
@@ -125,18 +125,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3739-count-subarrays-with-majority-element-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sumandey7684/Leetcode-solutions/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 ## Merge Sort
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3739-count-subarrays-with-majority-element-ii) |
 ## Counting
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [2029-stone-game-ix](https://github.com/sumandey7684/Leetcode-solutions/tree/master/2029-stone-game-ix) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Prefix Sum
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [1140-stone-game-ii](https://github.com/sumandey7684/Leetcode-solutions/tree/master/1140-stone-game-ii) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/sumandey7684/Leetcode-solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3737-count-subarrays-with-majority-element-i) |
@@ -144,8 +144,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3903-smallest-stable-index-i](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3904-smallest-stable-index-ii) |
 ## Greedy
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0678-valid-parenthesis-string](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0846-hand-of-straights](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0846-hand-of-straights/) | Medium |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/sumandey7684/Leetcode-solutions/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
@@ -157,8 +157,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/sumandey7684/Leetcode-solutions/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/sumandey7684/Leetcode-solutions/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 ## Sorting
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0332-reconstruct-itinerary](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0332-reconstruct-itinerary/) | Hard |
 | [0846-hand-of-straights](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0846-hand-of-straights/) | Medium |
 | [0853-car-fleet](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0853-car-fleet/) | Medium |
@@ -171,8 +171,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3727-maximum-alternating-sum-of-squares](https://github.com/sumandey7684/Leetcode-solutions/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3886-sum-of-sortable-integers](https://github.com/sumandey7684/Leetcode-solutions/tree/main/3886-sum-of-sortable-integers/) | Hard |
 ## String
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0022-generate-parentheses](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0022-generate-parentheses/) | Medium |
 | [0332-reconstruct-itinerary](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0332-reconstruct-itinerary/) | Hard |
 | [0678-valid-parenthesis-string](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0678-valid-parenthesis-string/) | Medium |
@@ -189,15 +189,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3863-minimum-operations-to-sort-a-string](https://github.com/sumandey7684/Leetcode-solutions/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/sumandey7684/Leetcode-solutions/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Sliding Window
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/sumandey7684/Leetcode-solutions/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/sumandey7684/Leetcode-solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/sumandey7684/Leetcode-solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/sumandey7684/Leetcode-solutions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 ## Breadth-First Search
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0684-redundant-connection](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0684-redundant-connection/) | Medium |
 | [0695-max-area-of-island](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
@@ -208,8 +208,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3310-remove-methods-from-project](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3310-remove-methods-from-project) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Graph Theory
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0332-reconstruct-itinerary](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0332-reconstruct-itinerary/) | Hard |
 | [0684-redundant-connection](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0684-redundant-connection/) | Medium |
@@ -221,8 +221,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3310-remove-methods-from-project](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3310-remove-methods-from-project) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/sumandey7684/Leetcode-solutions/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Heap (Priority Queue)
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0332-reconstruct-itinerary](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0332-reconstruct-itinerary/) | Hard |
 | [0355-design-twitter](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0355-design-twitter/) | Medium |
 | [0743-network-delay-time](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0743-network-delay-time/) | Medium |
@@ -231,8 +231,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/sumandey7684/Leetcode-solutions/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Matrix
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0695-max-area-of-island](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0931-minimum-falling-path-sum/) | Medium |
@@ -241,15 +241,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/sumandey7684/Leetcode-solutions/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 ## Shortest Path
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0743-network-delay-time](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0743-network-delay-time/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/sumandey7684/Leetcode-solutions/tree/main/3970-shortest-path-with-at-most-k-consecutive-identical-characters/) | Medium |
 ## Depth-First Search
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0332-reconstruct-itinerary](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0332-reconstruct-itinerary/) | Hard |
 | [0684-redundant-connection](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0684-redundant-connection/) | Medium |
@@ -260,167 +260,167 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3310-remove-methods-from-project](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3310-remove-methods-from-project) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sumandey7684/Leetcode-solutions/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 ## Union-Find
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0684-redundant-connection](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0684-redundant-connection/) | Medium |
 | [0695-max-area-of-island](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/sumandey7684/Leetcode-solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/sumandey7684/Leetcode-solutions/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Number Theory
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sumandey7684/Leetcode-solutions/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Simulation
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [1260-shift-2d-grid](https://github.com/sumandey7684/Leetcode-solutions/tree/master/1260-shift-2d-grid) |
 | [3498-reverse-degree-of-a-string](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
 ## Enumeration
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/sumandey7684/Leetcode-solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3345-smallest-divisible-digit-product-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3483-unique-3-digit-even-numbers) |
 | [3499-maximize-active-section-with-trade-i](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3886-sum-of-sortable-integers](https://github.com/sumandey7684/Leetcode-solutions/tree/main/3886-sum-of-sortable-integers/) | Hard |
 ## Binary Search
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/sumandey7684/Leetcode-solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/sumandey7684/Leetcode-solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sumandey7684/Leetcode-solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2333-minimum-sum-of-squared-difference](https://github.com/sumandey7684/Leetcode-solutions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3501-maximize-active-section-with-trade-ii) |
 ## Counting Sort
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 ## Backtracking
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0022-generate-parentheses](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0022-generate-parentheses/) | Medium |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Minimax
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [1140-stone-game-ii](https://github.com/sumandey7684/Leetcode-solutions/tree/master/1140-stone-game-ii) |
 | [1510-stone-game-iv](https://github.com/sumandey7684/Leetcode-solutions/tree/master/1510-stone-game-iv) |
 | [2029-stone-game-ix](https://github.com/sumandey7684/Leetcode-solutions/tree/master/2029-stone-game-ix) |
 ## Game Theory
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [1140-stone-game-ii](https://github.com/sumandey7684/Leetcode-solutions/tree/master/1140-stone-game-ii) |
 | [1510-stone-game-iv](https://github.com/sumandey7684/Leetcode-solutions/tree/master/1510-stone-game-iv) |
 | [2029-stone-game-ix](https://github.com/sumandey7684/Leetcode-solutions/tree/master/2029-stone-game-ix) |
 ## Zero-Sum Game
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [1140-stone-game-ii](https://github.com/sumandey7684/Leetcode-solutions/tree/master/1140-stone-game-ii) |
 | [1510-stone-game-iv](https://github.com/sumandey7684/Leetcode-solutions/tree/master/1510-stone-game-iv) |
 | [2029-stone-game-ix](https://github.com/sumandey7684/Leetcode-solutions/tree/master/2029-stone-game-ix) |
 ## Nim Game
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [1510-stone-game-iv](https://github.com/sumandey7684/Leetcode-solutions/tree/master/1510-stone-game-iv) |
 | [2029-stone-game-ix](https://github.com/sumandey7684/Leetcode-solutions/tree/master/2029-stone-game-ix) |
 ## Sprague–Grundy Theorem
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [1510-stone-game-iv](https://github.com/sumandey7684/Leetcode-solutions/tree/master/1510-stone-game-iv) |
 ## Bit Manipulation
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0371-sum-of-two-integers](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0371-sum-of-two-integers/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/sumandey7684/Leetcode-solutions/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sumandey7684/Leetcode-solutions/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/sumandey7684/Leetcode-solutions/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 ## Recursion
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [3483-unique-3-digit-even-numbers](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3483-unique-3-digit-even-numbers) |
 ## Dijkstra's Algorithm
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0743-network-delay-time](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0743-network-delay-time/) | Medium |
 ## Geometry
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [1401-circle-and-rectangle-overlapping](https://github.com/sumandey7684/Leetcode-solutions/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
 ## Longest Common Subsequence
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0712-minimum-ascii-delete-sum-for-two-strings/) | Medium |
 ## Stack
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0678-valid-parenthesis-string](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0853-car-fleet](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0853-car-fleet/) | Medium |
 ## Bracket Sequences
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0022-generate-parentheses](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0022-generate-parentheses/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0678-valid-parenthesis-string/) | Medium |
 ## Minimum Spanning Tree
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/sumandey7684/Leetcode-solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 ## Prim's Algorithm
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/sumandey7684/Leetcode-solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 ## Kruskal's Algorithm
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/sumandey7684/Leetcode-solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 ## Borůvka's Algorithm
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/sumandey7684/Leetcode-solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 ## Topological Sort
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 ## Memoization
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 ## Directed Acyclic Graph
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 ## Eulerian Circuit
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0332-reconstruct-itinerary](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0332-reconstruct-itinerary/) | Hard |
 ## Eulerian Path
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0332-reconstruct-itinerary](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0332-reconstruct-itinerary/) | Hard |
 ## Semi-Eulerian Graph
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0332-reconstruct-itinerary](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0332-reconstruct-itinerary/) | Hard |
 ## Linked List
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0355-design-twitter](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0355-design-twitter/) | Medium |
 ## Design
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0355-design-twitter](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0355-design-twitter/) | Medium |
 ## Monotonic Stack
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0853-car-fleet](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0853-car-fleet/) | Medium |
 ## Binary Indexed Tree
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/sumandey7684/Leetcode-solutions/tree/main/2916-subarrays-distinct-element-sum-of-squares-ii/) | Hard |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sumandey7684/Leetcode-solutions/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 ## Tree
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sumandey7684/Leetcode-solutions/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 <!---LeetCode Topics End-->
