@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0312-burst-balloons](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0312-burst-balloons/) | Hard |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0332-reconstruct-itinerary](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0332-reconstruct-itinerary/) | Hard |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0695-max-area-of-island](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
 | [0740-delete-and-earn](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0740-delete-and-earn/) | Medium |
 | [0846-hand-of-straights](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0846-hand-of-straights/) | Medium |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0371-sum-of-two-integers](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0371-sum-of-two-integers/) | Medium |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [1140-stone-game-ii](https://github.com/sumandey7684/Leetcode-solutions/tree/master/1140-stone-game-ii) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/sumandey7684/Leetcode-solutions/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
 | [1510-stone-game-iv](https://github.com/sumandey7684/Leetcode-solutions/tree/master/1510-stone-game-iv) |
