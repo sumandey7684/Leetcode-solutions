@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0931-minimum-falling-path-sum](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [1140-stone-game-ii](https://github.com/sumandey7684/Leetcode-solutions/tree/master/1140-stone-game-ii) |
 | [1260-shift-2d-grid](https://github.com/sumandey7684/Leetcode-solutions/tree/master/1260-shift-2d-grid) |
+| [1267-count-servers-that-communicate](https://github.com/sumandey7684/Leetcode-solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/sumandey7684/Leetcode-solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1584-min-cost-to-connect-all-points](https://github.com/sumandey7684/Leetcode-solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/sumandey7684/Leetcode-solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1267-count-servers-that-communicate](https://github.com/sumandey7684/Leetcode-solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [2029-stone-game-ix](https://github.com/sumandey7684/Leetcode-solutions/tree/master/2029-stone-game-ix) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Prefix Sum
@@ -213,6 +215,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
 | [0743-network-delay-time](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0743-network-delay-time/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
+| [1267-count-servers-that-communicate](https://github.com/sumandey7684/Leetcode-solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/sumandey7684/Leetcode-solutions/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3310-remove-methods-from-project](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3310-remove-methods-from-project) |
@@ -247,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
 | [0931-minimum-falling-path-sum](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0931-minimum-falling-path-sum/) | Medium |
 | [1260-shift-2d-grid](https://github.com/sumandey7684/Leetcode-solutions/tree/master/1260-shift-2d-grid) |
+| [1267-count-servers-that-communicate](https://github.com/sumandey7684/Leetcode-solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3665-twisted-mirror-path-count](https://github.com/sumandey7684/Leetcode-solutions/tree/main/3665-twisted-mirror-path-count/) | Medium |
@@ -267,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
 | [0743-network-delay-time](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0743-network-delay-time/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
+| [1267-count-servers-that-communicate](https://github.com/sumandey7684/Leetcode-solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/sumandey7684/Leetcode-solutions/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [3310-remove-methods-from-project](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3310-remove-methods-from-project) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sumandey7684/Leetcode-solutions/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
@@ -275,6 +280,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0684-redundant-connection](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0684-redundant-connection/) | Medium |
 | [0695-max-area-of-island](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
+| [1267-count-servers-that-communicate](https://github.com/sumandey7684/Leetcode-solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/sumandey7684/Leetcode-solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/sumandey7684/Leetcode-solutions/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Number Theory
