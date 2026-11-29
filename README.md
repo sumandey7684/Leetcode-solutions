@@ -262,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0743-network-delay-time](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0743-network-delay-time/) | Medium |
 | [0787-cheapest-flights-within-k-stops](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0787-cheapest-flights-within-k-stops/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/sumandey7684/Leetcode-solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+| [2076-process-restricted-friend-requests](https://github.com/sumandey7684/Leetcode-solutions/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/sumandey7684/Leetcode-solutions/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3286-find-a-safe-walk-through-a-grid) |
 | [3310-remove-methods-from-project](https://github.com/sumandey7684/Leetcode-solutions/tree/master/3310-remove-methods-from-project) |
@@ -318,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/sumandey7684/Leetcode-solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/sumandey7684/Leetcode-solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+| [2076-process-restricted-friend-requests](https://github.com/sumandey7684/Leetcode-solutions/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/sumandey7684/Leetcode-solutions/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Number Theory
 | Problem Name | Difficulty |
