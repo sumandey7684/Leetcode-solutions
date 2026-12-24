@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0312-burst-balloons](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0312-burst-balloons/) | Hard |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0332-reconstruct-itinerary](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0332-reconstruct-itinerary/) | Hard |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0645-set-mismatch](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0645-set-mismatch/) | Easy |
 | [0695-max-area-of-island](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0695-max-area-of-island/) | Medium |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0355-design-twitter](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0355-design-twitter/) | Medium |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0645-set-mismatch](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0645-set-mismatch/) | Easy |
 | [0740-delete-and-earn](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0740-delete-and-earn/) | Medium |
 | [0846-hand-of-straights](https://github.com/sumandey7684/Leetcode-solutions/tree/main/0846-hand-of-straights/) | Medium |
